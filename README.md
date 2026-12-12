@@ -7,10 +7,10 @@ AI certificate review software that extracts readings from supplier inspection c
 Marketing website and interactive product demonstration for CaliperBraid.
 
 - Industry: AI, Manufacturing & Quality, Document Automation
-- Founder: Uche Nnamdi (Founder & CEO)
+- Founder: Eghosa Aigbe (Founder & CEO)
 - Co-founder: Seun Oladipo (Co-founder & CTO)
 
-- Contact: uche@caliperbraid.site
+- Contact: eghosa@caliperbraid.site
 - Business model: Per-site licences by certificate volume
 
 ## Stack

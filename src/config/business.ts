@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'caliperbraid',
   name: 'CaliperBraid',
   domain: 'caliperbraid.site',
-  email: 'uche@caliperbraid.site',
+  email: 'eghosa@caliperbraid.site',
   tagline: 'Compare supplier certificates against purchase specifications.',
   industries: ['AI', 'Manufacturing & Quality', 'Document Automation'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Uche Nnamdi',
+      name: 'Eghosa Aigbe',
       role: 'Founder & CEO',
       location: 'Lagos',
-      bio: 'Uche led supplier quality at a contract manufacturer, signing off incoming lots against certificates that arrived in a dozen layouts, units and naming conventions. Uche founded CaliperBraid so inspectors can spend their time on the exceptions instead of retyping readings into spreadsheets.',
+      bio: 'Eghosa led supplier quality at a contract manufacturer, signing off incoming lots against certificates that arrived in a dozen layouts, units and naming conventions. Eghosa founded CaliperBraid so inspectors can spend their time on the exceptions instead of retyping readings into spreadsheets.',
       focus: ['Supplier quality', 'Customer pilots', 'Product direction'],
       quote: 'A certificate is only evidence once someone has checked it against the drawing revision you actually ordered.',
     },
@@ -167,7 +167,7 @@ export const business: Business = {
     heading: 'Built by people who have signed off incoming lots.',
     paragraphs: [
       'CaliperBraid helps incoming quality teams compare supplier certificates with purchase specifications — so inspectors review exceptions with the evidence in front of them instead of retyping readings.',
-      'Uche Nnamdi spent years in supplier quality reconciling certificates against drawings by hand. Seun Oladipo builds the extraction, mapping and tolerance pipeline on AWS, keeping the AI to suggestions and the decisions with quality staff.',
+      'Eghosa Aigbe spent years in supplier quality reconciling certificates against drawings by hand. Seun Oladipo builds the extraction, mapping and tolerance pipeline on AWS, keeping the AI to suggestions and the decisions with quality staff.',
     ],
     principles: [
       { title: 'Evidence first', body: 'Every flag links to the certificate line behind it.' },
