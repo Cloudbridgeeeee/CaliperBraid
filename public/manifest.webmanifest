@@ -1,0 +1,16 @@
+{
+  "name": "CaliperBraid",
+  "short_name": "CaliperBraid",
+  "description": "AI certificate review software that extracts readings from supplier inspection certificates, maps inconsistent field names and units to approved specifications, and checks confirmed values against configured limits so incoming quality teams can accept or reject each lot with the evidence in one place.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1114",
+  "theme_color": "#0f1114",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

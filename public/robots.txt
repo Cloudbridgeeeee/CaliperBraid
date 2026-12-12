@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /workspace
+
+Sitemap: https://caliperbraid.site/sitemap.xml
